@@ -1,0 +1,14 @@
+# Lightweight dependencies for Codex development
+Flask==2.3.3
+Flask-CORS==4.0.0
+PyYAML==6.0.2
+requests==2.31.0
+python-dateutil==2.8.2
+
+# Core astrology calculation (these are the heavy ones)
+# pyswisseph==2.10.3.2  # Comment out for faster setup
+# timezonefinder==6.2.0  # Comment out for faster setup
+# geopy==2.4.1  # Comment out for faster setup
+
+# Development only
+python-dotenv==1.0.0
